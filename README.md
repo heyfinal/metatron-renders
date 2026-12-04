@@ -77,11 +77,34 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [renders/v2_section_2magnet.png](print-forge/blade-scraper/renders/v2_section_2magnet.png)
 - [renders/v2_top.png](print-forge/blade-scraper/renders/v2_top.png)
 
+## print-forge/cradle_18650_modular
+
+- [board_vs_built_A.png](print-forge/cradle_18650_modular/board_vs_built_A.png)
+- [board_vs_built_B.png](print-forge/cradle_18650_modular/board_vs_built_B.png)
+- [render/A_bank.png](print-forge/cradle_18650_modular/render/A_bank.png)
+- [render/A_ends.png](print-forge/cradle_18650_modular/render/A_ends.png)
+- [render/A_hero.png](print-forge/cradle_18650_modular/render/A_hero.png)
+- [render/A_plus.png](print-forge/cradle_18650_modular/render/A_plus.png)
+- [render/A_tag.png](print-forge/cradle_18650_modular/render/A_tag.png)
+- [render/B_bank.png](print-forge/cradle_18650_modular/render/B_bank.png)
+- [render/B_hero.png](print-forge/cradle_18650_modular/render/B_hero.png)
+- [render/B_low.png](print-forge/cradle_18650_modular/render/B_low.png)
+- [render/B_tag.png](print-forge/cradle_18650_modular/render/B_tag.png)
+- [render/B_top.png](print-forge/cradle_18650_modular/render/B_top.png)
+- [render/pv_A_hero.png](print-forge/cradle_18650_modular/render/pv_A_hero.png)
+- [render/pv_B_hero.png](print-forge/cradle_18650_modular/render/pv_B_hero.png)
+- [render/pv_B_low.png](print-forge/cradle_18650_modular/render/pv_B_low.png)
+
 ## print-forge/dymo550_wall_rack
 
 - [front.png](print-forge/dymo550_wall_rack/front.png)
+- [qa/tag.png](print-forge/dymo550_wall_rack/qa/tag.png)
+- [qa/tagR.png](print-forge/dymo550_wall_rack/qa/tagR.png)
 - [qa/x449.png](print-forge/dymo550_wall_rack/qa/x449.png)
+- [render/hero.png](print-forge/dymo550_wall_rack/render/hero.png)
 - [render/prev_front.png](print-forge/dymo550_wall_rack/render/prev_front.png)
+- [render/side.png](print-forge/dymo550_wall_rack/render/side.png)
+- [render/tag.png](print-forge/dymo550_wall_rack/render/tag.png)
 - [side.png](print-forge/dymo550_wall_rack/side.png)
 
 ## print-forge/ronson_v3_concept
