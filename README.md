@@ -6,6 +6,7 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 
 - [boards/board_A_18650_single.png](concept-boards/18650-modular/boards/board_A_18650_single.png)
 - [boards/board_B_18650_honeycomb3.png](concept-boards/18650-modular/boards/board_B_18650_honeycomb3.png)
+- [cad_strip/strip_routing_single_cell.png](concept-boards/18650-modular/cad_strip/strip_routing_single_cell.png)
 - [gen/A1_hero.png](concept-boards/18650-modular/gen/A1_hero.png)
 - [gen/A2_bank.png](concept-boards/18650-modular/gen/A2_bank.png)
 - [gen/A2_bank_v2.png](concept-boards/18650-modular/gen/A2_bank_v2.png)
@@ -27,6 +28,7 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 ## concept-boards/dymo550-wall-rack
 
 - [cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png](concept-boards/dymo550-wall-rack/cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png)
+- [cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT_v1.png](concept-boards/dymo550-wall-rack/cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT_v1.png)
 - [cad_revC/_qa/cheek_prev.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/cheek_prev.png)
 - [cad_revC/_qa/hanger_prev.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/hanger_prev.png)
 - [cad_revC/_qa/hero_prev.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/hero_prev.png)
@@ -35,6 +37,16 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [cad_revC/_qa/plate.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/plate.png)
 - [cad_revC/_qa/side_prev.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/side_prev.png)
 - [cad_revC/_qa/tray_prev.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/tray_prev.png)
+- [cad_revC/_qa/voronoi_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_below.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_below.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_cheek.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_cheek.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_hanger.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_hanger.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_hero.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_hero.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_lip.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_lip.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_section.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_section.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_side.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_side.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_tray.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_tray.png)
+- [cad_revC/_qa/voronoi_revC/renders/builtrev_wall.png](concept-boards/dymo550-wall-rack/cad_revC/_qa/voronoi_revC/renders/builtrev_wall.png)
 - [cad_revC/renders/builtrev_below.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_below.png)
 - [cad_revC/renders/builtrev_cheek.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_cheek.png)
 - [cad_revC/renders/builtrev_hanger.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_hanger.png)
@@ -44,6 +56,15 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [cad_revC/renders/builtrev_side.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_side.png)
 - [cad_revC/renders/builtrev_tray.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_tray.png)
 - [cad_revC/renders/builtrev_wall.png](concept-boards/dymo550-wall-rack/cad_revC/renders/builtrev_wall.png)
+- [cad_revC/renders_v1/builtrev_below.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_below.png)
+- [cad_revC/renders_v1/builtrev_cheek.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_cheek.png)
+- [cad_revC/renders_v1/builtrev_hanger.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_hanger.png)
+- [cad_revC/renders_v1/builtrev_hero.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_hero.png)
+- [cad_revC/renders_v1/builtrev_lip.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_lip.png)
+- [cad_revC/renders_v1/builtrev_section.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_section.png)
+- [cad_revC/renders_v1/builtrev_side.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_side.png)
+- [cad_revC/renders_v1/builtrev_tray.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_tray.png)
+- [cad_revC/renders_v1/builtrev_wall.png](concept-boards/dymo550-wall-rack/cad_revC/renders_v1/builtrev_wall.png)
 - [dymo550-wall-rack_board_revA_2026-12-03.png](concept-boards/dymo550-wall-rack/dymo550-wall-rack_board_revA_2026-12-03.png)
 - [dymo550-wall-rack_board_revB_2026-12-04.png](concept-boards/dymo550-wall-rack/dymo550-wall-rack_board_revB_2026-12-04.png)
 - [dymo550-wall-rack_board_revC_2026-12-04.png](concept-boards/dymo550-wall-rack/dymo550-wall-rack_board_revC_2026-12-04.png)
@@ -107,6 +128,13 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [conceptC2.png](concept-boards/mirrordeck-icon/conceptC2.png)
 - [conceptC2_crop.png](concept-boards/mirrordeck-icon/conceptC2_crop.png)
 - [peek.png](concept-boards/mirrordeck-icon/peek.png)
+
+## concept-boards/spraycan-16in
+
+- [quad/Spraycan_Wall_Holder_Quad_front.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_front.png)
+- [quad/Spraycan_Wall_Holder_Quad_side.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_side.png)
+- [quad/Spraycan_Wall_Holder_Quad_three_quarter.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_three_quarter.png)
+- [quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png](concept-boards/spraycan-16in/quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png)
 
 ## print-forge/blade-scraper
 
