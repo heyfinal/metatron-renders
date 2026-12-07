@@ -120,6 +120,35 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revD/pat/5_kagome_wall.png](concept-boards/dymo550-wall-rack/revD/pat/5_kagome_wall.png)
 - [revD/pat/6_octet_wall.png](concept-boards/dymo550-wall-rack/revD/pat/6_octet_wall.png)
 
+## concept-boards/garage-wall-shelf
+
+- [after.png](concept-boards/garage-wall-shelf/after.png)
+- [detail.png](concept-boards/garage-wall-shelf/detail.png)
+- [dewalt.png](concept-boards/garage-wall-shelf/dewalt.png)
+- [exploded.png](concept-boards/garage-wall-shelf/exploded.png)
+- [garage-wall-shelf_board_revA_2026-12-06.png](concept-boards/garage-wall-shelf/garage-wall-shelf_board_revA_2026-12-06.png)
+- [garage-wall-shelf_board_revB_cleat_2026-12-07.png](concept-boards/garage-wall-shelf/garage-wall-shelf_board_revB_cleat_2026-12-07.png)
+- [gen/after.png](concept-boards/garage-wall-shelf/gen/after.png)
+- [gen/detail.png](concept-boards/garage-wall-shelf/gen/detail.png)
+- [gen/dewalt.png](concept-boards/garage-wall-shelf/gen/dewalt.png)
+- [gen/exploded.png](concept-boards/garage-wall-shelf/gen/exploded.png)
+- [gen/hero.png](concept-boards/garage-wall-shelf/gen/hero.png)
+- [gen/inuse.png](concept-boards/garage-wall-shelf/gen/inuse.png)
+- [gen/section.png](concept-boards/garage-wall-shelf/gen/section.png)
+- [gen/solder.png](concept-boards/garage-wall-shelf/gen/solder.png)
+- [gen/tri.png](concept-boards/garage-wall-shelf/gen/tri.png)
+- [inuse.png](concept-boards/garage-wall-shelf/inuse.png)
+- [revB/detail.png](concept-boards/garage-wall-shelf/revB/detail.png)
+- [revB/dewalt.png](concept-boards/garage-wall-shelf/revB/dewalt.png)
+- [revB/hero.png](concept-boards/garage-wall-shelf/revB/hero.png)
+- [revB/liftoff.png](concept-boards/garage-wall-shelf/revB/liftoff.png)
+- [revB/section.png](concept-boards/garage-wall-shelf/revB/section.png)
+- [revB/solder.png](concept-boards/garage-wall-shelf/revB/solder.png)
+- [revB/spray.png](concept-boards/garage-wall-shelf/revB/spray.png)
+- [revB/tri.png](concept-boards/garage-wall-shelf/revB/tri.png)
+- [section.png](concept-boards/garage-wall-shelf/section.png)
+- [solder.png](concept-boards/garage-wall-shelf/solder.png)
+
 ## concept-boards/mirrordeck-icon
 
 - [conceptA.png](concept-boards/mirrordeck-icon/conceptA.png)
