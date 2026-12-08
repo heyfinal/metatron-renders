@@ -25,6 +25,19 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [gen/b_block_module.png](concept-boards/18650-modular/gen/b_block_module.png)
 - [gen/b_block_top.png](concept-boards/18650-modular/gen/b_block_top.png)
 
+## concept-boards/dewalt-side-mount
+
+- [dewalt-side-mount_board_revA_2026-12-07.png](concept-boards/dewalt-side-mount/dewalt-side-mount_board_revA_2026-12-07.png)
+- [r2_brace.png](concept-boards/dewalt-side-mount/r2_brace.png)
+- [r2_front.png](concept-boards/dewalt-side-mount/r2_front.png)
+- [r2_iso.png](concept-boards/dewalt-side-mount/r2_iso.png)
+- [revA/bits.png](concept-boards/dewalt-side-mount/revA/bits.png)
+- [revA/drill.png](concept-boards/dewalt-side-mount/revA/drill.png)
+- [revA/hero.png](concept-boards/dewalt-side-mount/revA/hero.png)
+- [revA/section.png](concept-boards/dewalt-side-mount/revA/section.png)
+- [revA/side.png](concept-boards/dewalt-side-mount/revA/side.png)
+- [revA/tri.png](concept-boards/dewalt-side-mount/revA/tri.png)
+
 ## concept-boards/dymo550-wall-rack
 
 - [cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png](concept-boards/dymo550-wall-rack/cad_revC/DG-R550-W1_revC_BOARD-vs-BUILT.png)
