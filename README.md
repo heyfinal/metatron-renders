@@ -176,6 +176,7 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [quad/Spraycan_Wall_Holder_Quad_front.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_front.png)
 - [quad/Spraycan_Wall_Holder_Quad_side.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_side.png)
 - [quad/Spraycan_Wall_Holder_Quad_three_quarter.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_three_quarter.png)
+- [quad_71/Spraycan_Wall_Holder_Quad_71_three_quarter.png](concept-boards/spraycan-16in/quad_71/Spraycan_Wall_Holder_Quad_71_three_quarter.png)
 - [quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png](concept-boards/spraycan-16in/quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png)
 
 ## print-forge/blade-scraper
