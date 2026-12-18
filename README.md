@@ -312,6 +312,32 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [quad_71/Spraycan_Wall_Holder_Quad_71_three_quarter.png](concept-boards/spraycan-16in/quad_71/Spraycan_Wall_Holder_Quad_71_three_quarter.png)
 - [quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png](concept-boards/spraycan-16in/quad_big/Spraycan_Wall_Holder_Quad_Big_three_quarter.png)
 
+## concept-boards/swabstack
+
+- [SWABSTACK_board_revA_2026-12-17.png](concept-boards/swabstack/SWABSTACK_board_revA_2026-12-17.png)
+- [revA/cad/bo_deck.png](concept-boards/swabstack/revA/cad/bo_deck.png)
+- [revA/cad/bo_hero.png](concept-boards/swabstack/revA/cad/bo_hero.png)
+- [revA/cad/bo_open.png](concept-boards/swabstack/revA/cad/bo_open.png)
+- [revA/cad/bo_soak.png](concept-boards/swabstack/revA/cad/bo_soak.png)
+- [revA/cad/bo_swab.png](concept-boards/swabstack/revA/cad/bo_swab.png)
+- [revA/cad/side_os.png](concept-boards/swabstack/revA/cad/side_os.png)
+- [revA/caps.png](concept-boards/swabstack/revA/caps.png)
+- [revA/hero.png](concept-boards/swabstack/revA/hero.png)
+- [revA/hero_e1.png](concept-boards/swabstack/revA/hero_e1.png)
+- [revA/hero_m.png](concept-boards/swabstack/revA/hero_m.png)
+- [revA/inuse.png](concept-boards/swabstack/revA/inuse.png)
+- [revA/inuse_e1.png](concept-boards/swabstack/revA/inuse_e1.png)
+- [revA/inuse_m.png](concept-boards/swabstack/revA/inuse_m.png)
+- [revA/soak.png](concept-boards/swabstack/revA/soak.png)
+- [revA/swab.png](concept-boards/swabstack/revA/swab.png)
+- [revA/tag.png](concept-boards/swabstack/revA/tag.png)
+- [revA/tag_e1.png](concept-boards/swabstack/revA/tag_e1.png)
+- [revA/tag_m.png](concept-boards/swabstack/revA/tag_m.png)
+- [revA/tech.png](concept-boards/swabstack/revA/tech.png)
+- [revA/tips.png](concept-boards/swabstack/revA/tips.png)
+- [revA/tips_v1.png](concept-boards/swabstack/revA/tips_v1.png)
+- [revA/tq1600.png](concept-boards/swabstack/revA/tq1600.png)
+
 ## print-forge/blade-scraper
 
 - [grip_v3/renders/compare_iso.png](print-forge/blade-scraper/grip_v3/renders/compare_iso.png)
