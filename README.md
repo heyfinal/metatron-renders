@@ -304,6 +304,10 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revB/section.png](concept-boards/powder-capsule/revB/section.png)
 - [revB/taper.png](concept-boards/powder-capsule/revB/taper.png)
 
+## concept-boards/shower-caddy
+
+- [dymo_wall_rack_pattern_ref.png](concept-boards/shower-caddy/dymo_wall_rack_pattern_ref.png)
+
 ## concept-boards/spraycan-16in
 
 - [quad/Spraycan_Wall_Holder_Quad_front.png](concept-boards/spraycan-16in/quad/Spraycan_Wall_Holder_Quad_front.png)
