@@ -262,6 +262,28 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [section.png](concept-boards/garage-wall-shelf/section.png)
 - [solder.png](concept-boards/garage-wall-shelf/solder.png)
 
+## concept-boards/labmat
+
+- [boards/01_colorway_A_amber.png](concept-boards/labmat/boards/01_colorway_A_amber.png)
+- [boards/02_colorway_B_charcoal.png](concept-boards/labmat/boards/02_colorway_B_charcoal.png)
+- [boards/03_in_use_soldering.png](concept-boards/labmat/boards/03_in_use_soldering.png)
+- [boards/04_in_use_epoxy.png](concept-boards/labmat/boards/04_in_use_epoxy.png)
+- [boards/05_mold_tooling.png](concept-boards/labmat/boards/05_mold_tooling.png)
+- [boards/06_maker_mark.png](concept-boards/labmat/boards/06_maker_mark.png)
+- [boards/07_plan_and_sections.png](concept-boards/labmat/boards/07_plan_and_sections.png)
+- [boards/LABMAT_board_revA_2026-12-26.png](concept-boards/labmat/boards/LABMAT_board_revA_2026-12-26.png)
+- [revA/bo_mat.png](concept-boards/labmat/revA/bo_mat.png)
+- [revA/bo_mold.png](concept-boards/labmat/revA/bo_mold.png)
+- [revA/epoxy.png](concept-boards/labmat/revA/epoxy.png)
+- [revA/hero_amber.png](concept-boards/labmat/revA/hero_amber.png)
+- [revA/hero_charcoal.png](concept-boards/labmat/revA/hero_charcoal.png)
+- [revA/mark.png](concept-boards/labmat/revA/mark.png)
+- [revA/mold.png](concept-boards/labmat/revA/mold.png)
+- [revA/mold_e1.png](concept-boards/labmat/revA/mold_e1.png)
+- [revA/section.png](concept-boards/labmat/revA/section.png)
+- [revA/solder.png](concept-boards/labmat/revA/solder.png)
+- [revA/tri.png](concept-boards/labmat/revA/tri.png)
+
 ## concept-boards/magboot
 
 - [boards/01_hero.png](concept-boards/magboot/boards/01_hero.png)
@@ -418,6 +440,15 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revE/silhouettes_tile.png](concept-boards/magwire/revE/silhouettes_tile.png)
 - [revE/strip_tile.png](concept-boards/magwire/revE/strip_tile.png)
 - [revE/tqm_52.png](concept-boards/magwire/revE/tqm_52.png)
+- [revF/shot_mated.png](concept-boards/magwire/revF/shot_mated.png)
+- [revF/shot_true_a.png](concept-boards/magwire/revF/shot_true_a.png)
+- [revF/shot_true_b.png](concept-boards/magwire/revF/shot_true_b.png)
+- [revF/shot_true_c.png](concept-boards/magwire/revF/shot_true_c.png)
+- [revF/sim_tq_42_36.png](concept-boards/magwire/revF/sim_tq_42_36.png)
+- [revF/sim_tq_46_38.png](concept-boards/magwire/revF/sim_tq_46_38.png)
+- [revF/tq_42_36.png](concept-boards/magwire/revF/tq_42_36.png)
+- [revF/tq_46_38.png](concept-boards/magwire/revF/tq_46_38.png)
+- [revF/tq_46_38_print.png](concept-boards/magwire/revF/tq_46_38_print.png)
 
 ## concept-boards/mirrordeck-icon
 
@@ -427,6 +458,35 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [conceptC2.png](concept-boards/mirrordeck-icon/conceptC2.png)
 - [conceptC2_crop.png](concept-boards/mirrordeck-icon/conceptC2_crop.png)
 - [peek.png](concept-boards/mirrordeck-icon/peek.png)
+
+## concept-boards/nichebar
+
+- [boards/NICHEBAR_revA_board.png](concept-boards/nichebar/boards/NICHEBAR_revA_board.png)
+- [revA/alt_bone.png](concept-boards/nichebar/revA/alt_bone.png)
+- [revA/cad/gt_detail.png](concept-boards/nichebar/revA/cad/gt_detail.png)
+- [revA/cad/gt_end.png](concept-boards/nichebar/revA/cad/gt_end.png)
+- [revA/cad/gt_front.png](concept-boards/nichebar/revA/cad/gt_front.png)
+- [revA/cad/gt_hero.png](concept-boards/nichebar/revA/cad/gt_hero.png)
+- [revA/cad/gt_rear.png](concept-boards/nichebar/revA/cad/gt_rear.png)
+- [revA/cad/gt_top.png](concept-boards/nichebar/revA/cad/gt_top.png)
+- [revA/cad/tq1000.png](concept-boards/nichebar/revA/cad/tq1000.png)
+- [revA/cad/tqb1000.png](concept-boards/nichebar/revA/cad/tqb1000.png)
+- [revA/context.png](concept-boards/nichebar/revA/context.png)
+- [revA/context_v1.png](concept-boards/nichebar/revA/context_v1.png)
+- [revA/detail.png](concept-boards/nichebar/revA/detail.png)
+- [revA/end.png](concept-boards/nichebar/revA/end.png)
+- [revA/end_v1.png](concept-boards/nichebar/revA/end_v1.png)
+- [revA/hero.png](concept-boards/nichebar/revA/hero.png)
+- [revA/hero_v1.png](concept-boards/nichebar/revA/hero_v1.png)
+- [revA/hero_v2.png](concept-boards/nichebar/revA/hero_v2.png)
+- [revA/hero_v3.png](concept-boards/nichebar/revA/hero_v3.png)
+- [revA/rear.png](concept-boards/nichebar/revA/rear.png)
+- [revA/rear_e1.png](concept-boards/nichebar/revA/rear_e1.png)
+- [revA/rear_m.png](concept-boards/nichebar/revA/rear_m.png)
+- [revA/tagmacro.png](concept-boards/nichebar/revA/tagmacro.png)
+- [revA/tagmacro_m.png](concept-boards/nichebar/revA/tagmacro_m.png)
+- [revA/tech.png](concept-boards/nichebar/revA/tech.png)
+- [revA/top.png](concept-boards/nichebar/revA/top.png)
 
 ## concept-boards/porch-sign
 
