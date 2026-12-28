@@ -469,6 +469,8 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revA/cad/gt_hero.png](concept-boards/nichebar/revA/cad/gt_hero.png)
 - [revA/cad/gt_rear.png](concept-boards/nichebar/revA/cad/gt_rear.png)
 - [revA/cad/gt_top.png](concept-boards/nichebar/revA/cad/gt_top.png)
+- [revA/cad/nichebar_asm.png](concept-boards/nichebar/revA/cad/nichebar_asm.png)
+- [revA/cad/nichebar_exp.png](concept-boards/nichebar/revA/cad/nichebar_exp.png)
 - [revA/cad/tq1000.png](concept-boards/nichebar/revA/cad/tq1000.png)
 - [revA/cad/tqb1000.png](concept-boards/nichebar/revA/cad/tqb1000.png)
 - [revA/context.png](concept-boards/nichebar/revA/context.png)
