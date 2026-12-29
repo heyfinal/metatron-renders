@@ -489,6 +489,24 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revA/tagmacro_m.png](concept-boards/nichebar/revA/tagmacro_m.png)
 - [revA/tech.png](concept-boards/nichebar/revA/tech.png)
 - [revA/top.png](concept-boards/nichebar/revA/top.png)
+- [revB/cad/gt_end.png](concept-boards/nichebar/revB/cad/gt_end.png)
+- [revB/cad/gt_front.png](concept-boards/nichebar/revB/cad/gt_front.png)
+- [revB/cad/gt_hero.png](concept-boards/nichebar/revB/cad/gt_hero.png)
+- [revB/cad/gt_rear.png](concept-boards/nichebar/revB/cad/gt_rear.png)
+- [revB/cad/gt_top.png](concept-boards/nichebar/revB/cad/gt_top.png)
+- [revC/renders/board_vs_built.png](concept-boards/nichebar/revC/renders/board_vs_built.png)
+- [revC/renders/end.png](concept-boards/nichebar/revC/renders/end.png)
+- [revC/renders/front.png](concept-boards/nichebar/revC/renders/front.png)
+- [revC/renders/hero.png](concept-boards/nichebar/revC/renders/hero.png)
+- [revC/renders/pause_p1.png](concept-boards/nichebar/revC/renders/pause_p1.png)
+- [revC/renders/pause_p1_iso.png](concept-boards/nichebar/revC/renders/pause_p1_iso.png)
+- [revC/renders/pause_p2.png](concept-boards/nichebar/revC/renders/pause_p2.png)
+- [revC/renders/pause_p2_iso.png](concept-boards/nichebar/revC/renders/pause_p2_iso.png)
+- [revC/renders/rear.png](concept-boards/nichebar/revC/renders/rear.png)
+- [revC/renders/section.png](concept-boards/nichebar/revC/renders/section.png)
+- [revC/renders/sheet_pauses.png](concept-boards/nichebar/revC/renders/sheet_pauses.png)
+- [revC/renders/sheet_views.png](concept-boards/nichebar/revC/renders/sheet_views.png)
+- [revC/renders/top.png](concept-boards/nichebar/revC/renders/top.png)
 
 ## concept-boards/porch-sign
 
@@ -598,6 +616,16 @@ Design boards and renders from the METATRON fleet. Images only; synced daily.
 - [revA/tips.png](concept-boards/swabstack/revA/tips.png)
 - [revA/tips_v1.png](concept-boards/swabstack/revA/tips_v1.png)
 - [revA/tq1600.png](concept-boards/swabstack/revA/tq1600.png)
+
+## concept-boards/torchknob
+
+- [revA/crops/a.png](concept-boards/torchknob/revA/crops/a.png)
+- [revA/crops/b.png](concept-boards/torchknob/revA/crops/b.png)
+- [revA/crops/c.png](concept-boards/torchknob/revA/crops/c.png)
+- [revA/cx/ref_knob.png](concept-boards/torchknob/revA/cx/ref_knob.png)
+- [revA/refs.png](concept-boards/torchknob/revA/refs.png)
+- [revA/shots/section.png](concept-boards/torchknob/revA/shots/section.png)
+- [revA/shots/studio.png](concept-boards/torchknob/revA/shots/studio.png)
 
 ## concept-boards/trifoot
 
